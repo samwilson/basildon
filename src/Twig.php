@@ -2,11 +2,9 @@
 
 declare(strict_types=1);
 
-namespace App;
+namespace Samwilson\Basildon;
 
 use Addwiki\Mediawiki\Api\Client\Action\Request\ActionRequest;
-use App\Command\CommandBase;
-use App\CommonMark\HeadingOffsetExtension;
 use DateTime;
 use DateTimeImmutable;
 use DateTimeInterface;
@@ -28,6 +26,8 @@ use League\CommonMark\Extension\Table\TableExtension;
 use League\CommonMark\MarkdownConverter;
 use OutOfBoundsException;
 use Psr\Cache\CacheItemPoolInterface;
+use Samwilson\Basildon\Command\CommandBase;
+use Samwilson\Basildon\CommonMark\HeadingOffsetExtension;
 use Samwilson\CommonMarkLatex\LatexRendererExtension;
 use Samwilson\CommonMarkShortcodes\Shortcode;
 use Samwilson\CommonMarkShortcodes\ShortcodeExtension;

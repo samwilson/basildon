@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Test\Command;
+namespace Samwilson\Basildon\Test\Command;
 
-use App\Command\BuildCommand;
 use PHPUnit\Framework\TestCase;
+use Samwilson\Basildon\Command\BuildCommand;
 
 use function microtime;
 
 /**
- * @covers \App\Command\BuildCommand
+ * @covers \Samwilson\Basildon\Command\BuildCommand
  */
 final class BuildCommandTest extends TestCase
 {

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Test;
+namespace Samwilson\Basildon\Test;
 
-use App\Database;
-use App\Site;
-use App\Template;
 use PHPUnit\Framework\TestCase;
+use Samwilson\Basildon\Database;
+use Samwilson\Basildon\Site;
+use Samwilson\Basildon\Template;
 
 use function file_get_contents;
 
@@ -25,7 +25,7 @@ final class TemplateTest extends TestCase
     }
 
     /**
-     * @covers \App\Template::renderSimple
+     * @covers \Samwilson\Basildon\Template::renderSimple
      */
     public function testRenderSimple(): void
     {
@@ -48,7 +48,7 @@ The body text.
     }
 
     /**
-     * @covers \App\Template::render
+     * @covers \Samwilson\Basildon\Template::render
      */
     public function testShortcodes(): void
     {
@@ -86,7 +86,7 @@ There are 4 pages.
     }
 
     /**
-     * @covers \App\Template::getFormats()
+     * @covers \Samwilson\Basildon\Template::getFormats()
      */
     public function testGetFormats(): void
     {

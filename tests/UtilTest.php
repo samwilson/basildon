@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Test;
+namespace Samwilson\Basildon\Test;
 
-use App\Util;
 use PHPUnit\Framework\TestCase;
+use Samwilson\Basildon\Util;
 
 use function file_exists;
 use function glob;
@@ -15,7 +15,7 @@ use function touch;
 final class UtilTest extends TestCase
 {
     /**
-     * @covers \App\Util::rmdir()
+     * @covers \Samwilson\Basildon\Util::rmdir()
      */
     public function testRmdir(): void
     {
@@ -50,7 +50,7 @@ final class UtilTest extends TestCase
     }
 
     /**
-     * @covers \App\Util::xmlToArray()
+     * @covers \Samwilson\Basildon\Util::xmlToArray()
      * @dataProvider provideXmlToArray
      *
      * @param mixed[] $array

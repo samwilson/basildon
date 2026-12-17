@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Test;
+namespace Samwilson\Basildon\Test;
 
-use App\Page;
-use App\Site;
 use DateTime;
 use PHPUnit\Framework\TestCase;
+use Samwilson\Basildon\Page;
+use Samwilson\Basildon\Site;
 
 use function file_put_contents;
 use function unlink;
@@ -15,7 +15,7 @@ use function unlink;
 final class PageTest extends TestCase
 {
     /**
-     * @covers \App\Page::getMetadata()
+     * @covers \Samwilson\Basildon\Page::getMetadata()
      */
     public function testGetMetadata(): void
     {
@@ -35,7 +35,7 @@ final class PageTest extends TestCase
     }
 
     /**
-     * @covers \App\Page::getBody()
+     * @covers \Samwilson\Basildon\Page::getBody()
      */
     public function testGetBody(): void
     {
@@ -45,7 +45,7 @@ final class PageTest extends TestCase
     }
 
     /**
-     * @covers \App\Page::getLink()
+     * @covers \Samwilson\Basildon\Page::getLink()
      */
     public function testGetLink(): void
     {
@@ -62,7 +62,7 @@ final class PageTest extends TestCase
     }
 
     /**
-     * @covers \App\Page::write()
+     * @covers \Samwilson\Basildon\Page::write()
      */
     public function testWrite(): void
     {
@@ -114,7 +114,7 @@ final class PageTest extends TestCase
     }
 
     /**
-     * @covers \App\Page::write()
+     * @covers \Samwilson\Basildon\Page::write()
      * @dataProvider provideWriting
      *
      * @param mixed[] $metadata
