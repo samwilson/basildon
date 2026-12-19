@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\CommonMark;
+namespace Samwilson\Basildon\CommonMark;
 
 use League\CommonMark\Environment\EnvironmentBuilderInterface;
 use League\CommonMark\Event\DocumentParsedEvent;

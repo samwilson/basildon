@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace App;
+namespace Samwilson\Basildon;
 
 use Addwiki\Mediawiki\Api\Client\Action\ActionApi;
 use Addwiki\Mediawiki\Api\Client\Auth\UserAndPassword;
-use App\Command\BuildCommand;
 use Exception;
 use GuzzleHttp\Client;
+use Samwilson\Basildon\Command\BuildCommand;
 use stdClass;
 use Symfony\Component\Finder\Finder;
 use Symfony\Component\Yaml\Yaml;

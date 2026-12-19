@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace App\Command;
+namespace Samwilson\Basildon\Command;
 
-use App\Database;
-use App\Page;
-use App\Template;
-use App\Util;
+use Samwilson\Basildon\Database;
+use Samwilson\Basildon\Page;
+use Samwilson\Basildon\Template;
+use Samwilson\Basildon\Util;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Input\InputOption;

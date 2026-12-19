@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace App;
+namespace Samwilson\Basildon;
 
-use App\Command\CommandBase;
 use Exception;
+use Samwilson\Basildon\Command\CommandBase;
 use Symfony\Component\Finder\Finder;
 use Symfony\Component\Process\Process;
 use Twig\Cache\FilesystemCache;

@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace Test;
+namespace Samwilson\Basildon\Test;
 
-use App\Database;
-use App\Page;
-use App\Site;
-use App\Twig;
 use DateTime;
 use DateTimeImmutable;
 use DateTimeInterface;
 use DateTimeZone;
 use PHPUnit\Framework\TestCase;
+use Samwilson\Basildon\Database;
+use Samwilson\Basildon\Page;
+use Samwilson\Basildon\Site;
+use Samwilson\Basildon\Twig;
 
 use function ucfirst;
 
@@ -28,8 +28,8 @@ final class TwigTest extends TestCase
     }
 
     /**
-     * @covers \App\Twig::escapeCsv()
-     * @covers \App\Twig::escapeTex()
+     * @covers \Samwilson\Basildon\Twig::escapeCsv()
+     * @covers \Samwilson\Basildon\Twig::escapeTex()
      * @dataProvider provideEscape()
      */
     public function testEscape(string $strategy, ?string $in, string $out): void
@@ -57,7 +57,7 @@ final class TwigTest extends TestCase
     }
 
     /**
-     * @covers \App\Twig::functionQrCode()
+     * @covers \Samwilson\Basildon\Twig::functionQrCode()
      */
     public function testQrCode(): void
     {
@@ -68,7 +68,7 @@ final class TwigTest extends TestCase
     }
 
     /**
-     * @covers \App\Twig::filterMarkdownToLatex()
+     * @covers \Samwilson\Basildon\Twig::filterMarkdownToLatex()
      * @dataProvider provideImageUrlsToLatex()
      */
     public function testImageUrlsToLatex(string $pageId, string $markdown, string $latex): void
@@ -103,7 +103,7 @@ final class TwigTest extends TestCase
     }
 
     /**
-     * @covers \App\Twig::filterMarkdownToHtmlInline()
+     * @covers \Samwilson\Basildon\Twig::filterMarkdownToHtmlInline()
      */
     public function testFilterMarkdownToHtmlInline(): void
     {
@@ -114,7 +114,7 @@ final class TwigTest extends TestCase
     }
 
     /**
-     * @covers \App\Twig::functionDateCreate()
+     * @covers \Samwilson\Basildon\Twig::functionDateCreate()
      * @dataProvider provideDateCreate
      */
     public function testDateCreate(

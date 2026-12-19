@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace App;
+namespace Samwilson\Basildon;
 
-use App\Command\CommandBase;
+use Samwilson\Basildon\Command\CommandBase;
 use Symfony\Component\Yaml\Yaml;
 use Throwable;
 

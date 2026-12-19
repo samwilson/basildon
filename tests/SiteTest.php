@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Test;
+namespace Samwilson\Basildon\Test;
 
-use App\Site;
 use PHPUnit\Framework\TestCase;
+use Samwilson\Basildon\Site;
 
 final class SiteTest extends TestCase
 {
     /**
-     * @covers \App\Site::getPages()
+     * @covers \Samwilson\Basildon\Site::getPages()
      */
     public function testBasics(): void
     {
