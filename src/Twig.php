@@ -573,9 +573,8 @@ final class Twig extends AbstractExtension
      * Escape a TeX string.
      *
      * @param string|null $string The string to escape.
-     * @param string $charset The charset of the string. Not used.
      */
-    public function escapeTex(?string $string = '', string $charset = 'utf-8'): string
+    public function escapeTex(?string $string = ''): string
     {
         if ($string === null) {
             return '';
@@ -614,9 +613,8 @@ final class Twig extends AbstractExtension
      * Escape a CSV cell value by wrapping it in quotes if required, and escaping double-quotes.
      *
      * @param string|null $string The string to escape.
-     * @param string $charset The charset of the string.
      */
-    public function escapeCsv(?string $string = '', string $charset = 'utf-8'): string
+    public function escapeCsv(?string $string = ''): string
     {
         if ($string === null) {
             return '';
