@@ -6,7 +6,6 @@
         <exclude name="SlevomatCodingStandard.Files.FileLength.FileTooLong" />
         <!-- Exclude these type hints until we drop support for PHP 8.3. -->
         <exclude name="SlevomatCodingStandard.TypeHints.ClassConstantTypeHint.MissingNativeTypeHint" />
-<!--        <exclude name="SlevomatCodingStandard.PHP.UselessParentheses.UselessParentheses" />-->
     </rule>
     <file>.</file>
     <exclude-pattern>.phpunit/</exclude-pattern>
