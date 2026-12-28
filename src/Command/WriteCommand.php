@@ -23,6 +23,7 @@ final class WriteCommand extends CommandBase
         $this->setDescription('Write page contents from the database back into the Markdown files.');
     }
 
+    // phpcs:ignore Generic.CodeAnalysis.UnusedFunctionParameter.FoundInExtendedClassAfterLastUsed
     protected function execute(InputInterface $input, OutputInterface $output): int
     {
         $site = $this->getSite($input);
