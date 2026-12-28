@@ -1,13 +1,12 @@
 <?xml version="1.0"?>
 <ruleset name="Basildon">
     <rule ref="./vendor/roslov/psr12ext/PSR12Ext/ruleset.xml">
-        <!-- Exclude these type hints until we drop support for PHP 8.3. -->
-        <exclude name="SlevomatCodingStandard.TypeHints.ClassConstantTypeHint.MissingNativeTypeHint" />
-        <exclude name="SlevomatCodingStandard.PHP.UselessParentheses.UselessParentheses" />
-        <!-- @todo Fix these. -->
         <exclude name="SlevomatCodingStandard.Classes.ClassLength.ClassTooLong" />
         <exclude name="SlevomatCodingStandard.Complexity.Cognitive.ComplexityTooHigh" />
         <exclude name="SlevomatCodingStandard.Files.FileLength.FileTooLong" />
+        <!-- Exclude these type hints until we drop support for PHP 8.3. -->
+        <exclude name="SlevomatCodingStandard.TypeHints.ClassConstantTypeHint.MissingNativeTypeHint" />
+<!--        <exclude name="SlevomatCodingStandard.PHP.UselessParentheses.UselessParentheses" />-->
     </rule>
     <file>.</file>
     <exclude-pattern>.phpunit/</exclude-pattern>

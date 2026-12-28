@@ -84,6 +84,8 @@ final class Twig extends AbstractExtension
 
     protected Page $page;
 
+    protected MimeTypes $mimeTypes;
+
     /** @var mixed[] Runtime cache of API-retrieved info. */
     protected static array $data = [
         'commons' => [],
@@ -98,6 +100,7 @@ final class Twig extends AbstractExtension
         $this->db = $db;
         $this->site = $site;
         $this->page = $page;
+        $this->mimeTypes = new MimeTypes();
     }
 
     /**
@@ -261,7 +264,7 @@ final class Twig extends AbstractExtension
         if (!$cacheItem->isHit()) {
             $typeResponse = $this->site->getHttpClient()->head($url)->getHeader('Content-Type')[0] ?? null;
             if ($typeResponse !== null) {
-                $extension = (new MimeTypes())->getExtensions($typeResponse)[0] ?? null;
+                $extension = $this->mimeTypes->getExtensions($typeResponse)[0] ?? null;
             }
             if (!isset($extension)) {
                 $extension = pathinfo($url, PATHINFO_EXTENSION);
@@ -338,7 +341,9 @@ final class Twig extends AbstractExtension
      */
     public function functionWikidataQuery(string $sparql, string $endpoint = 'query.wikidata.org'): array
     {
-        return (new WikidataQuery($sparql, $this->site->getHttpClient(), $endpoint))->fetch();
+        $wikidataQuery = new WikidataQuery($sparql, $this->site->getHttpClient(), $endpoint);
+
+        return $wikidataQuery->fetch();
     }
 
     /**
@@ -573,8 +578,10 @@ final class Twig extends AbstractExtension
      * Escape a TeX string.
      *
      * @param string|null $string The string to escape.
+     * @param string $charset The charset of the string. Not used.
      */
-    public function escapeTex(?string $string = ''): string
+    // phpcs:ignore Generic.CodeAnalysis.UnusedFunctionParameter.FoundInExtendedClassAfterLastUsed
+    public function escapeTex(?string $string = '', string $charset = 'utf-8'): string
     {
         if ($string === null) {
             return '';
@@ -613,8 +620,10 @@ final class Twig extends AbstractExtension
      * Escape a CSV cell value by wrapping it in quotes if required, and escaping double-quotes.
      *
      * @param string|null $string The string to escape.
+     * @param string $charset The charset of the string. Not used.
      */
-    public function escapeCsv(?string $string = ''): string
+    // phpcs:ignore Generic.CodeAnalysis.UnusedFunctionParameter.FoundInExtendedClassAfterLastUsed
+    public function escapeCsv(?string $string = '', string $charset = 'utf-8'): string
     {
         if ($string === null) {
             return '';
